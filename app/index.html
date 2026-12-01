@@ -37,13 +37,13 @@
     }
   </script>
 
-  <link rel="icon" type="image/png" href="assets/favicon-96x96.png" sizes="96x96">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="shortcut icon" href="assets/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/assets/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="shortcut icon" href="/assets/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 
@@ -63,15 +63,15 @@
   <!-- Barra Superior Minimalista -->
   <header class="w-full bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="app-nitel.html" class="flex items-center gap-3 group">
-        <img alt="Nitel Logo" class="h-8 w-8 object-contain group-hover:rotate-6 transition-transform" src="assets/logo.png">
+      <a href="/app-nitel.html" class="flex items-center gap-3 group">
+        <img alt="Nitel Logo" class="h-8 w-8 object-contain group-hover:rotate-6 transition-transform" src="/assets/logo.png">
         <span class="font-display text-xl font-black tracking-tighter text-slate-900 dark:text-white uppercase italic">
           App Nitel
         </span>
       </a>
 
       <div class="flex items-center gap-3">
-        <a href="app-nitel.html" class="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-primary transition-colors">
+        <a href="/app-nitel.html" class="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-primary transition-colors">
           Sobre o App
         </a>
         <button id="theme-toggle" aria-label="Alternar tema" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
@@ -110,7 +110,7 @@
               <div class="py-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                 <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Link utilizado</span>
                 <span id="display-url" class="font-mono font-semibold text-slate-800 dark:text-slate-200 break-all">
-                  nitel.com.br/baixar.html
+                  nitel.com.br/app/
                 </span>
               </div>
 
@@ -178,7 +178,7 @@
   <footer class="w-full bg-slate-900 text-slate-300 py-4 px-4 sm:px-6 text-xs">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
       <span>Link oficial <strong class="text-white">Nitel</strong> • Crediário, Pix e Cashback</span>
-      <a href="contato.html" class="underline hover:text-white transition-colors">Precisa de ajuda?</a>
+      <a href="/contato.html" class="underline hover:text-white transition-colors">Precisa de ajuda?</a>
     </div>
   </footer>
 
@@ -221,7 +221,7 @@
       }
 
       // Se abrir localmente (file://), usa o link de produção como fallback no QR Code
-      const destinoQR = urlAtual.startsWith("http") ? urlAtual : "https://nitel.com.br/baixar.html";
+      const destinoQR = urlAtual.startsWith("http") ? urlAtual : "https://nitel.com.br/app/";
 
       new QRCode(document.getElementById("qrcode"), {
         text: destinoQR,
